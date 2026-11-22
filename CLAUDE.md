@@ -81,7 +81,7 @@ Dazu `assets/` (26 Bilder, 2,3 MB), `robots.txt`, `sitemap.xml`.
 
 **Shop-Produkte** (`shop.html`): `<article data-product data-cat="Gutscheine|Produkte">`-Blöcke, gleiche Vorgehensweise.
 
-**Navigation** steht in jeder Seite einzeln im `<header>`. Ein neuer Menüpunkt muss in allen acht Seiten ergänzt werden — es gibt kein gemeinsames Layout. Reihenfolge überall: Ihre Gesundheit · Training · Kurse · Rehasport · Sauna · Medical Wellness · Über uns · Shop · Beratungstermin. Impressum und Datenschutz haben bewusst keine Navigation, nur den Rückweg zur Startseite.
+**Navigation** steht in jeder Seite einzeln im `<header>`. Ein neuer Menüpunkt muss in allen acht Seiten ergänzt werden — es gibt kein gemeinsames Layout. Alle Seiten nutzen seit November 2026 denselben Kopfbereich: Untermenü „Ihre Gesundheit“ (Startseite · Training · Kurse · Pilates Reformer · Sauna), Untermenü „Prävention“ (YARA, weitere Präventionskurse hier ergänzen), dann Rehasport · Medical Wellness · Über uns · Shop · „Alle Angebote buchen“ (Eversports) · Beratungstermin. Das Handy-Menü erscheint unter 1240 px (`max-width: 1239px` / `min-width: 1240px`). Impressum und Datenschutz haben bewusst keine Navigation, nur den Rückweg zur Startseite.
 
 **Footer** ebenso pro Seite. Impressum- und Datenschutz-Link müssen auf **jeder** Seite bleiben — § 5 DDG verlangt ständige Verfügbarkeit.
 
@@ -142,6 +142,7 @@ Die Unterseiten Training, Kurse, Medical Wellness, Über uns und Sauna kommen au
 | Zweck | URL |
 | --- | --- |
 | Beratungstermin (alle CTAs) | `https://calendly.com/ellevital-info/beratungsgesprach` |
+| Buchung aller Angebote (Eversports) | `https://www.eversports.de/s/ellevital-woman-in-balance` |
 | Selbsttest Bindegewebe | `https://ellevital.gesundfit.app/bindegewebeselbsttest-intro/` |
 | Selbsttest Hormonbalance | `https://ellevital.gesundfit.app/hormonbalance-selbsttest-intro/` |
 | Selbsttest Gelenke | `https://ellevital.gesundfit.app/gelenkeselbsttest-intro/` |

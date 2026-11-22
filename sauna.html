@@ -62,6 +62,7 @@
   [hidden] { display: none !important; }
   [data-dd-item]:hover { background: #F7F3EC; }
   [data-dd-btn]:hover { opacity: .75; }
+    [data-dd-panel]::before { content: ""; position: absolute; left: 0; right: 0; top: -14px; height: 14px; }
   details > summary { list-style: none; cursor: pointer; outline: none; }
   details > summary::-webkit-details-marker { display: none; }
   .faqmk { display: inline-block; transition: transform .28s ease; }
@@ -70,8 +71,8 @@
   .ctabtn { transition: transform .2s ease, box-shadow .2s ease, background .2s ease; }
   .ctabtn:hover { transform: translateY(-2px); }
   @keyframes evFadeIn { from { opacity: 0; } to { opacity: 1; } }
-  @media (max-width: 900px) { [data-desktop-nav] { display: none !important; } [data-hamburger] { display: flex !important; } }
-  @media (min-width: 901px) { [data-hamburger] { display: none !important; } }
+  @media (max-width: 1239px) { [data-desktop-nav] { display: none !important; } [data-hamburger] { display: flex !important; } }
+  @media (min-width: 1240px) { [data-hamburger] { display: none !important; } }
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -86,20 +87,28 @@
     <a href="index.html" style="display:block; text-decoration:none;">
       <img src="assets/ellevital-logo-new.png" alt="ellevital" style="height:60px; width:auto; display:block;">
     </a>
-    <nav data-desktop-nav style="display:flex; align-items:center; gap:18px; flex-wrap:wrap;">
+    <nav data-desktop-nav style="display:flex; align-items:center; gap:14px; flex-wrap:wrap;">
         <span data-dd style="position:relative; display:inline-flex; align-items:center;">
           <button type="button" data-dd-btn aria-expanded="false" aria-controls="dd-gesundheit" style="font-family:'Jost',sans-serif; font-size:15px; letter-spacing:.02em; color:#B7924F; display:inline-flex; align-items:center; gap:6px; background:none; border:none; padding:0; cursor:pointer; font-weight:500;">Ihre Gesundheit<span data-dd-mk style="font-size:11px; line-height:1; transition:transform .2s ease;">▼</span></button>
           <div id="dd-gesundheit" data-dd-panel hidden style="position:absolute; top:calc(100% + 12px); left:0; min-width:212px; background:#FDFBF7; border:1px solid #E7DFD3; border-radius:8px; box-shadow:0 16px 36px rgba(50,46,43,0.14); padding:8px; z-index:70; display:flex; flex-direction:column;">
             <a href="index.html" data-dd-item style="padding:11px 14px; border-radius:6px; font-size:15px; color:#4A4438; text-decoration:none;">Startseite</a>
             <a href="training.html" data-dd-item style="padding:11px 14px; border-radius:6px; font-size:15px; color:#4A4438; text-decoration:none;">Training</a>
             <a href="kurse.html" data-dd-item style="padding:11px 14px; border-radius:6px; font-size:15px; color:#4A4438; text-decoration:none;">Kurse</a>
+            <a href="pilates-reformer.html" data-dd-item style="padding:11px 14px; border-radius:6px; font-size:15px; color:#4A4438; text-decoration:none;">Pilates Reformer</a>
             <a href="sauna.html" data-dd-item style="padding:11px 14px; border-radius:6px; font-size:15px; color:#4A4438; text-decoration:none;">Sauna</a>
+          </div>
+        </span>
+        <span data-dd style="position:relative; display:inline-flex; align-items:center;">
+          <button type="button" data-dd-btn aria-expanded="false" aria-controls="dd-praevention" style="font-family:'Jost',sans-serif; font-size:15px; letter-spacing:.02em; color:#4A4438; display:inline-flex; align-items:center; gap:6px; background:none; border:none; padding:0; cursor:pointer; font-weight:500;">Prävention<span data-dd-mk style="font-size:11px; line-height:1; transition:transform .2s ease;">▼</span></button>
+          <div id="dd-praevention" data-dd-panel hidden style="position:absolute; top:calc(100% + 12px); left:0; min-width:212px; background:#FDFBF7; border:1px solid #E7DFD3; border-radius:8px; box-shadow:0 16px 36px rgba(50,46,43,0.14); padding:8px; z-index:70; display:flex; flex-direction:column;">
+            <a href="yara.html" data-dd-item style="white-space:nowrap; padding:11px 14px; border-radius:6px; font-size:15px; color:#4A4438; text-decoration:none;">YARA – Entspannung erleben</a>
           </div>
         </span>
         <a class="navlink" href="rehasport.html" style="font-family:'Jost',sans-serif; font-size:15px; letter-spacing:.02em; color:#4A4438; text-decoration:none;">Rehasport</a>
         <a class="navlink" href="medical-wellness.html" style="font-family:'Jost',sans-serif; font-size:15px; letter-spacing:.02em; color:#4A4438; text-decoration:none;">Medical Wellness</a>
         <a class="navlink" href="ueber-uns.html" style="font-family:'Jost',sans-serif; font-size:15px; letter-spacing:.02em; color:#4A4438; text-decoration:none;">Über uns</a>
         <a class="navlink" href="shop.html" style="font-family:'Jost',sans-serif; font-size:15px; letter-spacing:.02em; color:#4A4438; text-decoration:none;">Shop</a>
+        <a href="https://www.eversports.de/s/ellevital-woman-in-balance" target="_blank" rel="noopener" style="font-family:'Jost',sans-serif; font-size:15px; letter-spacing:.02em; color:#6E7358; background:transparent; border:1.5px solid #6E7358; padding:11px 23px; border-radius:999px; text-decoration:none; white-space:nowrap;">Alle Angebote buchen</a>
         <a class="ctabtn" href="https://calendly.com/ellevital-info/beratungsgesprach" target="_blank" rel="noopener" style="font-family:'Jost',sans-serif; font-size:15px; letter-spacing:.02em; color:#F7F3EC; background:#6E7358; padding:12px 24px; border-radius:999px; text-decoration:none; white-space:nowrap;">Beratungstermin</a>
       </nav>
     <button type="button" data-hamburger id="menubtn" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobilmenu" style="display:none; flex-direction:column; gap:5px; background:none; border:none; cursor:pointer; padding:8px;">
@@ -117,12 +126,15 @@
     <a href="index.html" data-close style="font-family:'Cormorant Garamond',serif; font-size:32px; color:#F7F3EC; text-decoration:none; padding:13px 0; border-bottom:1px solid rgba(255,255,255,0.15);">Ihre Gesundheit</a>
     <a href="training.html" data-close style="font-family:'Cormorant Garamond',serif; font-size:32px; color:#F7F3EC; text-decoration:none; padding:13px 0; border-bottom:1px solid rgba(255,255,255,0.15);">Training</a>
     <a href="kurse.html" data-close style="font-family:'Cormorant Garamond',serif; font-size:32px; color:#F7F3EC; text-decoration:none; padding:13px 0; border-bottom:1px solid rgba(255,255,255,0.15);">Kurse</a>
+    <a href="pilates-reformer.html" data-close style="font-family:'Cormorant Garamond',serif; font-size:32px; color:#F7F3EC; text-decoration:none; padding:13px 0; border-bottom:1px solid rgba(255,255,255,0.15);">Pilates Reformer</a>
     <a href="rehasport.html" data-close style="font-family:'Cormorant Garamond',serif; font-size:32px; color:#F7F3EC; text-decoration:none; padding:13px 0; border-bottom:1px solid rgba(255,255,255,0.15);">Rehasport</a>
     <a href="sauna.html" data-close style="font-family:'Cormorant Garamond',serif; font-size:32px; color:#F7F3EC; text-decoration:none; padding:13px 0; border-bottom:1px solid rgba(255,255,255,0.15); opacity:.65;">Sauna</a>
+    <a href="yara.html" data-close style="font-family:'Cormorant Garamond',serif; font-size:32px; color:#F7F3EC; text-decoration:none; padding:13px 0; border-bottom:1px solid rgba(255,255,255,0.15);">Prävention · YARA</a>
     <a href="medical-wellness.html" data-close style="font-family:'Cormorant Garamond',serif; font-size:32px; color:#F7F3EC; text-decoration:none; padding:13px 0; border-bottom:1px solid rgba(255,255,255,0.15);">Medical Wellness</a>
     <a href="ueber-uns.html" data-close style="font-family:'Cormorant Garamond',serif; font-size:32px; color:#F7F3EC; text-decoration:none; padding:13px 0; border-bottom:1px solid rgba(255,255,255,0.15);">Über uns</a>
     <a href="shop.html" data-close style="font-family:'Cormorant Garamond',serif; font-size:32px; color:#F7F3EC; text-decoration:none; padding:13px 0; border-bottom:1px solid rgba(255,255,255,0.15);">Shop</a>
-    <a href="https://calendly.com/ellevital-info/beratungsgesprach" target="_blank" rel="noopener" data-close style="margin-top:30px; font-family:'Mulish',sans-serif; font-weight:600; font-size:18px; color:#2E2A24; background:#F7F3EC; padding:18px; border-radius:999px; text-decoration:none; text-align:center;">Beratungstermin vereinbaren</a>
+    <a href="https://www.eversports.de/s/ellevital-woman-in-balance" target="_blank" rel="noopener" data-close style="margin-top:28px; font-family:'Mulish',sans-serif; font-weight:600; font-size:18px; color:#2E2A24; background:#F7F3EC; padding:18px; border-radius:999px; text-decoration:none; text-align:center;">Alle Angebote buchen</a>
+    <a href="https://calendly.com/ellevital-info/beratungsgesprach" target="_blank" rel="noopener" data-close style="margin-top:12px; font-family:'Mulish',sans-serif; font-weight:600; font-size:18px; color:#2E2A24; background:#F7F3EC; padding:18px; border-radius:999px; text-decoration:none; text-align:center;">Beratungstermin vereinbaren</a>
   </div>
 
   <!-- Hero -->
@@ -274,21 +286,30 @@
 })();
 
   (function () {
-    var wrap = document.querySelector('[data-dd]');
-    if (!wrap) return;
-    var btn = wrap.querySelector('[data-dd-btn]');
-    var panel = wrap.querySelector('[data-dd-panel]');
-    var mk = wrap.querySelector('[data-dd-mk]');
-    var set = function (on) {
-      panel.hidden = !on;
-      btn.setAttribute('aria-expanded', on ? 'true' : 'false');
-      if (mk) mk.style.transform = on ? 'rotate(180deg)' : 'none';
-    };
-    btn.addEventListener('click', function (e) { e.stopPropagation(); set(panel.hidden); });
-    wrap.addEventListener('mouseenter', function () { if (matchMedia('(hover: hover)').matches) set(true); });
-    wrap.addEventListener('mouseleave', function () { if (matchMedia('(hover: hover)').matches) set(false); });
-    document.addEventListener('click', function (e) { if (!wrap.contains(e.target)) set(false); });
-    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
+    var wraps = document.querySelectorAll('[data-dd]');
+    var hover = function () { return matchMedia('(hover: hover)').matches; };
+    var all = [];
+    wraps.forEach(function (wrap) {
+      var btn = wrap.querySelector('[data-dd-btn]');
+      var panel = wrap.querySelector('[data-dd-panel]');
+      var mk = wrap.querySelector('[data-dd-mk]');
+      var set = function (on) {
+        panel.hidden = !on;
+        btn.setAttribute('aria-expanded', on ? 'true' : 'false');
+        if (mk) mk.style.transform = on ? 'rotate(180deg)' : 'none';
+      };
+      all.push({ wrap: wrap, set: set });
+      btn.addEventListener('click', function (e) {
+        e.stopPropagation();
+        var open = hover() ? true : panel.hidden;
+        all.forEach(function (o) { if (o.wrap !== wrap) o.set(false); });
+        set(open);
+      });
+      wrap.addEventListener('mouseenter', function () { if (hover()) set(true); });
+      wrap.addEventListener('mouseleave', function () { if (hover()) set(false); });
+    });
+    document.addEventListener('click', function (e) { all.forEach(function (o) { if (!o.wrap.contains(e.target)) o.set(false); }); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') all.forEach(function (o) { o.set(false); }); });
   })();
 </script>
 </body>
