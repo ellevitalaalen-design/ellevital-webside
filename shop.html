@@ -31,11 +31,11 @@
   <style>
     *, *::before, *::after { box-sizing: border-box; }
     body { margin: 0; font-family: 'Mulish', sans-serif; background: #F7F1E8; color: #322E2B; }
-    @media (max-width: 1239px) {
+    @media (max-width: 1299px) {
       [data-desktop-nav] { display: none !important; }
       [data-hamburger] { display: flex !important; }
     }
-    @media (min-width: 1240px) {
+    @media (min-width: 1300px) {
       [data-hamburger] { display: none !important; }
     }
   </style>
@@ -52,18 +52,17 @@
 <div style="background:#F7F1E8; overflow-x:clip; min-height:100vh;">
 
   <header style="position:sticky; top:0; z-index:50; background:rgba(247,241,232,0.88); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); border-bottom:1px solid #E7DFD2;">
-    <div style="max-width:1240px; margin:0 auto; padding:0 clamp(20px,4vw,48px); min-height:76px; padding-top:8px; padding-bottom:8px; display:flex; align-items:center; justify-content:space-between;flex-wrap:wrap;">
+    <div style="max-width:1360px; margin:0 auto; padding:0 clamp(20px,3vw,40px); min-height:76px; padding-top:8px; padding-bottom:8px; display:flex; align-items:center; justify-content:space-between;flex-wrap:wrap;">
       <a href="index.html#top" style="display:flex; align-items:center; text-decoration:none;flex-wrap:wrap;">
         <img src="assets/ellevital-logo-new.png" alt="ellevital" style="height:56px; width:auto; display:block;">
       </a>
-      <nav data-desktop-nav style="display:flex; align-items:center; gap:14px;flex-wrap:wrap;">
+      <nav data-desktop-nav style="display:flex; align-items:center; gap:12px;flex-wrap:wrap;">
         <span data-dd style="position:relative; display:inline-flex; align-items:center;">
           <button type="button" data-dd-btn aria-expanded="false" aria-controls="dd-gesundheit" style="font-family:'Jost',sans-serif; font-size:16px; color:#4A463F; letter-spacing:0.3px; display:inline-flex; align-items:center; gap:6px; background:none; border:none; padding:0; cursor:pointer; font-weight:400;">Ihre Gesundheit<span data-dd-mk style="font-size:11px; line-height:1; transition:transform .2s ease;">▼</span></button>
           <div id="dd-gesundheit" data-dd-panel hidden style="position:absolute; top:calc(100% + 12px); left:0; min-width:212px; background:#FFFFFF; border:1px solid #E7DFD2; border-radius:8px; box-shadow:0 16px 36px rgba(50,46,43,0.14); padding:8px; z-index:70; display:flex; flex-direction:column;">
             <a href="index.html" data-dd-item style="padding:11px 14px; border-radius:6px; font-size:15px; color:#4A463F; text-decoration:none;">Startseite</a>
             <a href="training.html" data-dd-item style="padding:11px 14px; border-radius:6px; font-size:15px; color:#4A463F; text-decoration:none;">Training</a>
             <a href="kurse.html" data-dd-item style="padding:11px 14px; border-radius:6px; font-size:15px; color:#4A463F; text-decoration:none;">Kurse</a>
-            <a href="pilates-reformer.html" data-dd-item style="padding:11px 14px; border-radius:6px; font-size:15px; color:#4A463F; text-decoration:none;">Pilates Reformer</a>
             <a href="sauna.html" data-dd-item style="padding:11px 14px; border-radius:6px; font-size:15px; color:#4A463F; text-decoration:none;">Sauna</a>
           </div>
         </span>
@@ -73,11 +72,12 @@
             <a href="yara.html" data-dd-item style="white-space:nowrap; padding:11px 14px; border-radius:6px; font-size:15px; color:#4A463F; text-decoration:none;">YARA – Entspannung erleben</a>
           </div>
         </span>
+        <a href="pilates-reformer.html" style="font-family:'Jost',sans-serif; font-size:16px; color:#5E6B50; text-decoration:none; letter-spacing:0.3px; font-weight:600; display:inline-flex; align-items:center; gap:7px;"><span aria-hidden="true" style="width:7px; height:7px; border-radius:50%; background:#B08A4B; display:inline-block;"></span>Digital Reformer</a>
         <a href="rehasport.html" style="font-family:'Jost',sans-serif; font-size:16px; color:#4A463F; text-decoration:none; letter-spacing:0.3px;">Rehasport</a>
         <a href="medical-wellness.html" style="font-family:'Jost',sans-serif; font-size:16px; color:#4A463F; text-decoration:none; letter-spacing:0.3px;">Medical Wellness</a>
         <a href="ueber-uns.html" style="font-family:'Jost',sans-serif; font-size:16px; color:#4A463F; text-decoration:none; letter-spacing:0.3px;">Über uns</a>
         <a href="shop.html" aria-current="page" style="font-family:'Jost',sans-serif; font-size:16px; color:#5E6B50; font-weight:600; text-decoration:none; letter-spacing:0.3px;">Shop</a>
-        <a href="https://www.eversports.de/s/ellevital-woman-in-balance" target="_blank" rel="noopener" style="font-family:'Mulish',sans-serif; font-weight:700; font-size:15px; color:#5E6B50; background:transparent; border:1.5px solid #5E6B50; padding:11px 17px; border-radius:40px; text-decoration:none;">Alle Angebote buchen</a>
+        <a href="https://www.eversports.de/s/ellevital-woman-in-balance" target="_blank" rel="noopener" style="font-family:'Mulish',sans-serif; font-weight:700; font-size:15px; color:#5E6B50; background:transparent; border:1.5px solid #5E6B50; padding:11px 17px; border-radius:40px; text-decoration:none;">Online buchen</a>
         <a href="https://calendly.com/ellevital-info/beratungsgesprach" target="_blank" rel="noopener" style="font-family:'Mulish',sans-serif; font-weight:700; font-size:15px; color:#F7F1E8; background:#5E6B50; padding:12px 18px; border-radius:40px; text-decoration:none;">Beratungstermin</a>
       </nav>
       <button type="button" data-hamburger id="menubtn" aria-expanded="false" aria-controls="mobilmenu" aria-label="Menü" style="display:none; flex-direction:column; gap:5px; background:none; border:none; cursor:pointer; padding:8px;">
@@ -93,9 +93,9 @@
         <div style="font-family:'Cormorant Garamond',serif; font-style:italic; font-weight:600; font-size:30px; color:#F7F1E8;">ellevital</div>
         <button data-close aria-label="Schließen" style="background:none; border:none; color:#F7F1E8; font-size:38px; line-height:1; cursor:pointer;">×</button>
       </div>
+      <a href="pilates-reformer.html" data-close style="font-family:'Cormorant Garamond',serif; font-size:38px; color:#F7F1E8; text-decoration:none; padding:14px 0; border-bottom:1px solid rgba(255,255,255,0.15);">Digital Reformer</a>
       <a href="training.html" data-close style="font-family:'Cormorant Garamond',serif; font-size:38px; color:#F7F1E8; text-decoration:none; padding:14px 0; border-bottom:1px solid rgba(255,255,255,0.15);">Training</a>
       <a href="kurse.html" data-close style="font-family:'Cormorant Garamond',serif; font-size:38px; color:#F7F1E8; text-decoration:none; padding:14px 0; border-bottom:1px solid rgba(255,255,255,0.15);">Kurse</a>
-      <a href="pilates-reformer.html" data-close style="font-family:'Cormorant Garamond',serif; font-size:38px; color:#F7F1E8; text-decoration:none; padding:14px 0; border-bottom:1px solid rgba(255,255,255,0.15);">Pilates Reformer</a>
         <a href="rehasport.html" data-close style="font-family:'Cormorant Garamond',serif; font-size:38px; color:#F7F1E8; text-decoration:none; padding:14px 0; border-bottom:1px solid rgba(255,255,255,0.15);">Rehasport</a>
         <a href="sauna.html" data-close style="font-family:'Cormorant Garamond',serif; font-size:38px; color:#F7F1E8; text-decoration:none; padding:14px 0; border-bottom:1px solid rgba(255,255,255,0.15);">Sauna</a>
       <a href="yara.html" data-close style="font-family:'Cormorant Garamond',serif; font-size:38px; color:#F7F1E8; text-decoration:none; padding:14px 0; border-bottom:1px solid rgba(255,255,255,0.15);">Prävention · YARA</a>
