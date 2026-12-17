@@ -368,6 +368,19 @@
           <div style="min-height:440px;position:relative;background:url(&quot;assets/kurse-3-opt.jpg&quot;) center/contain no-repeat #EAE2D4"></div>
         </section>
 
+        <!-- online buchen (Eversports-Widget) -->
+        <section id="buchen" style="padding:clamp(48px,7vw,90px) clamp(20px,5vw,64px);background:#F4EFE7">
+          <div style="text-align:center;max-width:720px;margin:0 auto 36px">
+            <div style="font-family:Jost,sans-serif;font-size:13px;letter-spacing:.28em;text-transform:uppercase;color:#55603F">Online buchen</div>
+            <h2 style="font-family:'Cormorant Garamond',serif;font-size:47px;font-weight:500;line-height:1.1;margin:14px 0 16px;color:#3A342B">Kurstermine &amp; freie Plätze</h2>
+            <p style="font-family:Jost,sans-serif;font-size:18px;font-weight:300;line-height:1.7;color:#5C5346;margin:0">Wählen Sie Ihren Kurs und sichern Sie sich direkt Ihren Platz.</p>
+          </div>
+          <div style="max-width:1100px;margin:0 auto">
+            <div data-eversports-widget-id="49445030-a884-4f07-84cc-eeae0c013acd"></div>
+            <noscript><p style="font-family:Jost,sans-serif;font-size:17px;text-align:center;color:#5C5346">Die Kurstermine finden Sie auch direkt bei <a href="https://www.eversports.de/s/ellevital-woman-in-balance" target="_blank" rel="noopener" style="color:#55603F">Eversports</a>.</p></noscript>
+          </div>
+        </section>
+
         <!-- kurse -->
         <section style="padding:clamp(48px,7vw,90px) clamp(20px,5vw,64px);background:#F4EFE7">
           <div style="text-align:center;max-width:720px;margin:0 auto 40px">
@@ -720,4 +733,6 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') all.forEach(function (o) { o.set(false); }); });
   })();
 </script>
+<!-- Eversports-Widget: Skript nur einmal pro Seite -->
+<script type="module" src="https://widget-static.eversports.io/loader.js" async defer></script>
 </body></html>
