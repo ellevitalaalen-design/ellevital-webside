@@ -165,7 +165,7 @@ Kontakt: ellevital GmbH, Eduard-Pfeiffer-Str. 13, 73430 Aalen, 07361 62850, info
 - **14 Kursfotos fehlen.** Sie waren in der Quelldatei nie enthalten; die Kacheln zeigen nur Text. Betroffen: Body & Mind, Body Workout, Fascial Stretch, Formen & Straffen, Gesichts-Yoga, Medical Yoga, Mobility, Morning Mix, Pilates, Rücken & Gelenke, Step & Tone, Vital Zirkel, Brain Balance, Cardio Dance Mix.
 - **Wochenplan ist keine Datei.** Der Abschnitt auf `kurse.html` zeigt den Plan als Bild (`assets/kurse-3-opt.jpg`); es gibt bewusst keinen Download und keine PDF-Anfrage, der Button führt zum Beratungsgespräch. Bei neuem Plan einfach das Bild ersetzen.
 - **Ambient-Video entfernt.** Es lag auf der alten WordPress-Installation. Soll es zurück: MP4 nach `assets/` legen und den Abschnitt neu anlegen.
-- **Shop ohne Bezahlung.** `shop.html` ist ein Katalog, die Buttons zeigen „Bald verfügbar". Sobald der Anbieter feststeht, dort verlinken.
+- **Shop:** Gutscheine werden über das Eversports-Gutschein-Widget (`#gutscheine`) online verkauft; die alten Gutschein-Karten, der Kategoriefilter und alle „Bald verfügbar“-Hinweise wurden im Dezember 2026 entfernt. Die drei Produkte (Tees, Öl) stehen nur als Info mit Preis da, ohne Online-Kauf.
 - **Schreibweise der Straße prüfen.** Impressum und die neueren Seiten schreiben „Eduard-Pfeiffer-Straße“ (zwei f), die alte WordPress-Seite schrieb „Eduard Pfeifer Strasse“. Maßgeblich ist die Handelsregister-Schreibweise — einmal verbindlich klären und überall gleich setzen.
 - **Google-Unternehmensprofil ist veraltet.** Für die lokale Sichtbarkeit der wirksamste offene Punkt — wirkt stärker als jede weitere Änderung an der Website.
 
