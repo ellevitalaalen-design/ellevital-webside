@@ -144,7 +144,7 @@ Die Unterseiten Training, Kurse, Medical Wellness, Über uns und Sauna kommen au
 | Beratungstermin (alle CTAs) | `https://calendly.com/ellevital-info/beratungsgesprach` |
 | Buchung aller Angebote (Eversports) | `https://www.eversports.de/s/ellevital-woman-in-balance` |
 | Selbsttest Bindegewebe | `https://ellevital.gesundfit.app/bindegewebeselbsttest-intro/` |
-| Selbsttest Hormonbalance | `https://ellevital.gesundfit.app/hormonbalance-selbsttest-intro/` |
+| Selbsttest Hormonbalance (Hormon-Kompass) | `https://www.figurscout-coach.de/k-programm-7/ellevital-hormon-kompass` |
 | Selbsttest Gelenke | `https://ellevital.gesundfit.app/gelenkeselbsttest-intro/` |
 | Facebook | `https://www.facebook.com/profile.php?id=61562247976360` |
 | Instagram | `https://www.instagram.com/ellevital.aa/` |
